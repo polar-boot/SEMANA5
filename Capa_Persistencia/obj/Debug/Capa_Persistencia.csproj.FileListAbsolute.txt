@@ -1,0 +1,16 @@
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.csproj.AssemblyReference.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.Properties.Resources.resources
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.csproj.GenerateResource.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.csproj.CoreCompileInputs.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Persistencia.exe.config
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Persistencia.exe
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Persistencia.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Aplicacion.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Acceso_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Aplicacion.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Datos.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\bin\Debug\Capa_Acceso_Datos.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Per.0E28285F.Up2Date
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.exe
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Persistencia\obj\Debug\Capa_Persistencia.pdb

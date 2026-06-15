@@ -1,0 +1,6 @@
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Datos\obj\Debug\Capa_Datos.pdb

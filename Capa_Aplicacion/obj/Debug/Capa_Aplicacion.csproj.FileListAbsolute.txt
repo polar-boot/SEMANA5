@@ -1,0 +1,11 @@
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Aplicacion.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Aplicacion.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Acceso_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Datos.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Acceso_Datos.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\bin\Debug\Capa_Datos.pdb
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\obj\Debug\Capa_Aplicacion.csproj.AssemblyReference.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\obj\Debug\Capa_Aplicacion.csproj.CoreCompileInputs.cache
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\obj\Debug\Capa_Apl.5FABCAA1.Up2Date
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\obj\Debug\Capa_Aplicacion.dll
+C:\Users\gabyl\Desktop\T.J\May-Sep-2025_POOII-main\Proyectos\CRUD\Capa_Aplicacion\obj\Debug\Capa_Aplicacion.pdb
